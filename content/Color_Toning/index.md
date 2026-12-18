@@ -72,12 +72,39 @@ slider:
 
 ## Methods
 
-### Blending Methods
+The Color Toning Tool provides seven different tools:
+
+1. L\*a\*b\* Blending
+2. RGB - Sliders
+3. RGB - Curves
+4. Color Balance Shadows/Midtones/Highlights
+5. Saturation 2 Colors
+6. L\*a\*b\* Color Correction Grid
+7. Color Correction Regions
+
+### Blending Methods: RGB Sliders and Curves, L\*a\*b\* Blending
 
 The blending methods are divided into **L\*a\*b\* blending** which uses
 both lab chromatic components "a" and "b", and **RGB - Sliders** and
-**RGB - Curves** which use the same RGB algorithm but differ in the user
+**RGB - Curves** which use the same algorithm but differ in the user
 interface.
+
+#### RGB-sliders
+
+RGB sliders is the simplest color toning method. The interface is designed
+to be similar to the one used in Lightroom.
+
+There are a pair of sliders for Shadows and a pair for Highlights. The
+upper slider sets the hue, while the lower sets the strength. With the
+strength slider set to 0 (left) no change is made to the image. 
+
+The "Balance" slider sets the balance between highlights and shadows.
+Lowering the balance (moving it left) limits the shadow color toning
+settings to the darkest areas of an image, while the highlight color toning
+settings will be extended into the midtones. Increasing the balance
+reverses this shift.
+
+
 
 The Lab method isolates the color component from the luminance, whereas
 the two RGB methods indirectly act on the luminance. This difference
@@ -152,20 +179,6 @@ The difference with "Special chroma" lies in using the color curve. In
 "Special chroma '2 colors'" case, only the two hues focused by the
 vertical lines are used.
 
-#### RGB-sliders particularities
-
-The searched ergonomic aims to be closed to the Lightroom one (like by
-the way "Saturation 2 colors")
-
-You have two sliders with two levels at your disposal, the first one for
-highlights, the second one for shadows. For each of both sliders you can
-set the wished hue and strength: When set to 0, the two strength sliders
-doesn't change anything to the image.
-
-The "Balance" slider allows to set the equilibrium between high and low
-lights. By moving it to the left (negative values) the action on
-highlights is increased, whereas to the right (positive values) the on
-action shadows is increased.
 
 ### Addition Methods
 
